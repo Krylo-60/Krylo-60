@@ -4,18 +4,18 @@
 
 <!-- Animated Wave Header -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a14,50:00f2ff,100:7000ff&height=220&section=header&text=Krylo&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%202%2C780%2B%20Commits%20%7C%20Krylo%27s%20Skybase&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Krylo Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a14,50:00f2ff,100:7000ff&height=220&section=header&text=Krylo&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%206%2C900%2B%20Contributions%20%7C%20Krims%20Code%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Krylo Header"/>
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Software+Engineer;Systems+Architect;2%2C780%2B+GitHub+Commits;Architect+of+Krylo's+Skybase;AI-Powered+Systems+Builder;Prodigy+Coder" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Software+Engineer;Systems+Architect;6%2C900%2B+GitHub+Contributions;183-Day+Active+Streak;Founder+of+Krims+Code+AI+%26+Krylo+Client;AI-Powered+Systems+Builder" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <!-- Typing Banner SVG Terminal -->
-<a href="https://krishivstudios.github.io">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00F2FF&background=050a14&center=true&vCenter=true&width=760&height=65&lines=krylo%40skybase%3A~%24+%2E%2Fstart_intro%2Esh;HI%2C+I+AM+KRYLO+AND+I+BUILD+THE+DIGITAL+UNIVERSE;Architect+of+Krylo's+Skybase+%26+Krishiv+Studios;2%2C780%2B+GitHub+Commits+Across+Production+Repos" alt="Krylo Terminal Intro" width="100%" />
+<a href="https://www.krims-code.net/projects">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00F2FF&background=050a14&center=true&vCenter=true&width=760&height=65&lines=krylo%40krims%3A~%24+%2E%2Fstart_intro%2Esh;HI%2C+I+AM+KRYLO+AND+I+BUILD+THE+DIGITAL+UNIVERSE;Founder+of+Krims+Code+AI+%26+Krylo+Client;6%2C822%2B+Commits+%7C+183-Day+Streak+%7C+29+Public+Repos" alt="Krylo Terminal Intro" width="100%" />
 </a>
 
 <br/><br/>
@@ -46,7 +46,7 @@
 <img src="https://img.shields.io/github/followers/Krylo-60?style=for-the-badge&color=7000ff&labelColor=050a14&label=FOLLOWERS" alt="Followers"/>
 </p>
 
-<p><i>&#9889; "Full-Stack Software Engineer with 2,780+ GitHub Commits · Architect of Krishiv Studios & Krylo's Skybase." &#9889;</i></p>
+<p><i>&#9889; "Full-Stack Software Engineer with 6,900+ GitHub Contributions &amp; a 183-Day Streak · Founder of Krims Code AI &amp; Krylo Client." &#9889;</i></p>
 </div>
 
 <!-- ========================================== -->
@@ -107,7 +107,7 @@
 |---|---|
 | ⚡ | **Status:** Full-Stack Software Engineer & Systems Architect |
 | 🧠 | **Philosophy:** Try ideas fast, build without bloat, and refine constantly. Expanding the digital universe. |
-| 📊 | **Contributions:** 2,780+ GitHub commits across 25+ cloud repositories |
+| 📊 | **Contributions:** 6,902 total contributions (6,822+ commits, 183-day streak) across 29+ public repos |
 | 👑 | **Enterprises:** Founder of Krylo's Skybase & Krims Code AI Ecosystem |
 | 🤝 | **AI Alliance:** Google Gemini + Antigravity Engineering Agents |
 | 💡 | **Motto:** Build fast, deploy lean, scale endlessly |
@@ -228,7 +228,8 @@
 
 ### &#127941; Achievement Badges
 
-<img src="https://img.shields.io/badge/%E2%9A%A1%20GitHub%20Commits-2%2C780%2B-00f2ff?style=for-the-badge&labelColor=050a14" alt="2780+ Commits"/>
+<img src="https://img.shields.io/badge/%E2%9A%A1%20Contributions-6%2C902%2B-00f2ff?style=for-the-badge&labelColor=050a14" alt="6902+ Contributions"/>
+<img src="https://img.shields.io/badge/%F0%9F%94%A5%20Streak-183%20Days-ff0055?style=for-the-badge&labelColor=050a14" alt="183 Day Streak"/>
 <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20Software%20Engineer-Elite%20Tier-7000ff?style=for-the-badge&labelColor=050a14" alt="Software Engineer"/>
 <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Krishiv%20Studios-Founder-00f2ff?style=for-the-badge&labelColor=050a14" alt="Krishiv Studios"/>
 <img src="https://img.shields.io/badge/%F0%9F%91%91%20Krylo's%20Skybase-Creator-ff0055?style=for-the-badge&labelColor=050a14" alt="Krylo's Skybase"/>
