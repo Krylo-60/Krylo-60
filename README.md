@@ -22,20 +22,20 @@
 
 <!-- Social Badges -->
 <p>
-<a href="https://krishivstudios.github.io">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Portfolio-Krylo-00f2ff?style=for-the-badge&logo=vercel&logoColor=050a14&labelColor=050a14" alt="Portfolio"/>
+<a href="https://www.krims-code.net">
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20Krims%20Code-krims--code.net-00f2ff?style=for-the-badge&logo=vercel&logoColor=050a14&labelColor=050a14" alt="Krims Code"/>
 </a>
-<a href="https://www.youtube.com/@KryloBlox60">
-  <img src="https://img.shields.io/badge/%E2%96%B6%20YouTube-@KryloBlox60-ff0055?style=for-the-badge&logo=youtube&logoColor=ffffff&labelColor=050a14" alt="YouTube"/>
+<a href="https://www.krims-code.net/projects">
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80%20All%20Projects-Directory-10b981?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=050a14" alt="Projects"/>
+</a>
+<a href="https://www.krims-code.net/projects/kryloclient">
+  <img src="https://img.shields.io/badge/%E2%9B%8F%EF%B8%8F%20Krylo%20Client-OneClient-38bdf8?style=for-the-badge&logo=minecraft&logoColor=ffffff&labelColor=050a14" alt="Krylo Client"/>
+</a>
+<a href="https://www.krims-code.net/videos">
+  <img src="https://img.shields.io/badge/%E2%96%B6%20Trailers-Part%201--3-ff0055?style=for-the-badge&logo=youtube&logoColor=ffffff&labelColor=050a14" alt="Trailers"/>
 </a>
 <a href="https://discord.gg/sYaVJtXgQb">
-  <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Support%20Discord-sYaVJtXgQb-5865f2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Support Discord"/>
-</a>
-<a href="https://discord.gg/QZ3KfPsH4Y">
-  <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Discord-Nexus%20Server-7000ff?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Discord"/>
-</a>
-<a href="https://github.com/krylobloxyt-60">
-  <img src="https://img.shields.io/badge/%F0%9F%94%97%20Alt%20Account-krylobloxyt--60-7000ff?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=050a14" alt="Alt Account"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Discord%20HQ-sYaVJtXgQb-5865f2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Support Discord"/>
 </a>
 </p>
 
@@ -79,12 +79,12 @@
 
 | | |
 |---|---|
-| 📡 | **Working on:** [SMPLink SaaS](https://krishivstudios.github.io/#saas) & [Krylo Portfolio](https://krishivstudios.github.io) |
-| 🌱 | **Learning:** Advanced Systems Architecture, Multi-Tenant SaaS, AI Failover Engines |
-| 🎯 | **2026 Goal:** Surpass 3,500+ contributions & scale Krishiv Studios & Krylo's Skybase |
-| 🎮 | **Playing:** Asphalt 9 · Brawl Stars · Valorant · Minecraft 1.21.x |
-| 💬 | **Ask me about:** HTML, CSS, JS, Node.js, Discord Bots, Skript, Vercel APIs |
-| ⚡ | **Fun fact:** Started coding young — now with 2,780+ GitHub commits, building cloud microservices and 100+ deployed projects! |
+| 📡 | **Working on:** [Krims Code AI™](https://www.krims-code.net/projects/krims-code-ai), [Krylo Client](https://www.krims-code.net/projects/kryloclient) & [Automation Studio](https://www.krims-code.net/projects/automation-studio) |
+| 🌱 | **Building:** Rust OneClient Launcher, Fabric Mods (`KrimsConfig` + `KryloPlus`), & Cloudflare/Vercel Edge Apps |
+| 🎯 | **Mission:** Zero-bloat developer tools, 0–100 Discord Security, & Java + Bedrock SMP infrastructure |
+| 🎮 | **Playing:** Minecraft 26.2 / 1.21.x · Valorant · Brawl Stars · Asphalt 9 |
+| 💬 | **Ask me about:** Node.js, Discord.js, Rust, Fabric Modding, Cloudflare Workers, Vercel & AI Agents |
+| ⚡ | **Hub:** Explore every live project at [krims-code.net/projects](https://www.krims-code.net/projects) |
 
 <!-- ========================================== -->
 <!-- BENTO LAYOUT — Main Content               -->
@@ -135,19 +135,19 @@
 <!-- Right Column: Projects + Gaming + Stats -->
 <td width="50%" valign="top">
 
-<h3>🚀 Featured Projects & SaaS</h3>
+<h3>🚀 Featured Projects &amp; Ecosystem</h3>
 
 | Project | What It Does |
 |---|---|
-| 👑 [**Krylo's Skybase Ecosystem**](https://discord.gg/skybase) | Official Aviation-themed YouTube production hub, casting crew, & gaming community |
-| 🤖 [**Krims Code AI & Premium Fleet**](https://github.com/Krylo-60/krims-discord-bot) | 100 enterprise slash commands, 0ms Groq LPUs, live Elite SMP sync, 2x XP leveling, & multi-turn memory |
-| 🌐 [**Krishiv Studios Ecosystem**](https://krishivstudios.github.io) | Master published portal linking AI microservices, Vercel apps, & cloud infrastructure |
-| 💰 [**SMPLink SaaS**](https://krishivstudios.github.io/#saas) | $9.99/mo subscription portal & Discord bot for Minecraft server owners |
-| 🌐 [**KryloSMP Player Portal**](https://krylosmp-player-portal.vercel.app) | Live web dashboard with 3D skin heads, leaderboards, & JSON state inspector |
-| 🎮 [**KryloSMP Minecraft Network**](https://krylosmp-store-website.vercel.app) | 1.21.x survival network with custom Skript engines, bounties, & OP ranks |
-| 📟 [**Krims Code CLI**](https://github.com/Krylo-60/krims-code-cli) | Production cyberpunk terminal assistant with multi-AI provider support |
-| ☁️ [**Krims Code Vercel API**](https://krims-code-chatbot.vercel.app) | Serverless cloud API managing player economy, clan data, & verification |
-| 🐍 [**3D Snake & CI/CD Workflows**](https://github.com/Krylo-60/Krylo-60) | Automated GitHub Actions workflow generating 3D matrix profile graphics |
+| ⛏️ [**Krylo Client**](https://www.krims-code.net/projects/kryloclient) | Custom Minecraft client made with OneClient (Rust) + KrimsConfig, KryloPlus &amp; 5-target multi-OS support |
+| 🤖 [**Krims Code AI™**](https://www.krims-code.net/projects/krims-code-ai) | 58 grouped slash commands, 0–100 Security Audit, 4-Step Wizard, 7 Animated Bot Emojis &amp; Smart AI Tickets |
+| ⚡ [**Krims Automation Studio**](https://www.krims-code.net/projects/automation-studio) | Visual no-code workflow builder connecting Discord triggers, conditions &amp; actions |
+| 🛠️ [**1-Click Server Builder**](https://www.krims-code.net/projects/server-builder) | Instant server templates, Owner Overwrite Mode &amp; `/export-template` cloning at `builder.krims-code.net` |
+| 🔑 [**Krims Agent API &amp; SKILL.md**](https://www.krims-code.net/projects/agent-api) | SHA-256 scoped `krims_live_...` keys so AI agents control Discord servers safely |
+| ⚙️ [**KrimsConfig**](https://www.krims-code.net/projects/krimsconfig) &amp; [**KryloPlus**](https://www.krims-code.net/projects/kryloplus) | Custom Fabric mods for instant profile switching, PvP HUDs &amp; client performance |
+| 🌍 [**KryloSMP Network**](https://www.krims-code.net/projects/krylosmp) | Java + Bedrock crossplay SMP with custom economy, crates &amp; DiscordSRV sync |
+| 🎬 [**Official Trailers (Part 1–3)**](https://www.krims-code.net/videos) | 60fps ecosystem showcases + hidden YouTube Easter Egg hunt (`+1,000 Krims Points`) |
+| 📦 [**All Projects Directory**](https://www.krims-code.net/projects) | Full index of every Krylo &amp; Krims Code project at `krims-code.net/projects` |
 
 <br/>
 
@@ -209,7 +209,7 @@
 ### &#128736; Tech Arsenal
 
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,firebase,vercel,git,github,vscode,python&perline=10&theme=dark" alt="Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=rust,ts,js,nodejs,vite,cloudflare,vercel,postgres,git,github,python&perline=11&theme=dark" alt="Tech Stack"/>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a14,100:0a1929&height=1&section=header" width="100%"/>
