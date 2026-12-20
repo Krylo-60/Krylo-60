@@ -1,8 +1,8 @@
 name: Hourly System Heartbeat
 
 on:
-  schedule:
-    - cron: '*/30 * * * *' # Runs every 30 minutes (twice an hour)
+#   schedule:
+#     - cron: '*/30 * * * *' # Runs every 30 minutes (twice an hour)
   workflow_dispatch: # Allows manual trigger
 
 jobs:
