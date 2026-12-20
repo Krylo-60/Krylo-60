@@ -286,7 +286,7 @@
 ### &#128200; Git Activity Telemetry (31-Day Window)
 
 <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=7000ff&point=00f2ff&area=true&area_color=7000ff&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=7000ff&point=00f2ff&area=true&area_color=7000ff&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
 </a>
 
 </div>
