@@ -4,18 +4,18 @@
 
 <!-- Animated Wave Header -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a14,50:00f2ff,100:7000ff&height=220&section=header&text=Krylo&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%206%2C900%2B%20Contributions%20%7C%20Krims%20Code%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Krylo Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a14,50:00f2ff,100:7000ff&height=220&section=header&text=Krylo&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%206%2C900%2B%20Contributions%20%7C%20Krims%20Code%20AI&descAlignY=58&descSize=18&fontFamily=Space%20Grotesk,Inter,Segoe%20UI,sans-serif&animation=fadeIn" width="100%" alt="Krylo Header"/>
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Software+Engineer;Systems+Architect;6%2C900%2B+GitHub+Contributions;183-Day+Active+Streak;Founder+of+Krims+Code+AI+%26+Krylo+Client;AI-Powered+Systems+Builder" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Software+Engineer;Systems+Architect;6%2C900%2B+GitHub+Contributions;183-Day+Active+Streak;Founder+of+Krims+Code+AI+%26+Krylo+Client;AI-Powered+Systems+Builder" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <!-- Typing Banner SVG Terminal -->
 <a href="https://www.krims-code.net/projects">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00F2FF&background=050a14&center=true&vCenter=true&width=760&height=65&lines=krylo%40krims%3A~%24+%2E%2Fstart_intro%2Esh;HI%2C+I+AM+KRYLO+AND+I+BUILD+THE+DIGITAL+UNIVERSE;Founder+of+Krims+Code+AI+%26+Krylo+Client;6%2C822%2B+Commits+%7C+183-Day+Streak+%7C+29+Public+Repos" alt="Krylo Terminal Intro" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=00F2FF&background=050a14&center=true&vCenter=true&width=760&height=65&lines=krylo%40krims%3A~%24+%2E%2Fstart_intro%2Esh;HI%2C+I+AM+KRYLO+AND+I+BUILD+THE+DIGITAL+UNIVERSE;Founder+of+Krims+Code+AI+%26+Krylo+Client;6%2C822%2B+Commits+%7C+183-Day+Streak+%7C+29+Public+Repos" alt="Krylo Terminal Intro" width="100%" />
 </a>
 
 <br/><br/>
@@ -355,9 +355,9 @@
 <!-- ANIMATED WAVE FOOTER                      -->
 <!-- ========================================== -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7000ff,50:00f2ff,100:050a14&height=120&section=footer&text=System%20Online%20%E2%9A%A1%202024&fontColor=ffffff&fontSize=18&fontAlignY=65&animation=fadeIn" width="100%" alt="Footer Wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7000ff,50:00f2ff,100:050a14&height=120&section=footer&text=System%20Online%20%E2%9A%A1%202024&fontColor=ffffff&fontSize=18&fontAlignY=65&fontFamily=JetBrains%20Mono,Fira%20Code,monospace&animation=fadeIn" width="100%" alt="Footer Wave"/>
 <br/>
 <sub>🌐 System active since 2024 · Designed with &#9889; by <b>Krylo</b> &amp; AI Agents · Built different &#128640;</sub>
 <br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=0:00f2ff,100:7000ff&height=40&text=&#128081;%20GODLY%20KING%20README%20&#128081;&fontSize=14&fontColor=7bdcff&animation=scaleIn" alt="Godly King"/>
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=0:00f2ff,100:7000ff&height=40&text=&#128081;%20GODLY%20KING%20README%20&#128081;&fontSize=14&fontColor=7bdcff&fontFamily=JetBrains%20Mono,Fira%20Code,monospace&animation=scaleIn" alt="Godly King"/>
 </div>
