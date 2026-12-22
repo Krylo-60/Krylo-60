@@ -57,11 +57,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a14,100:0a1929&height=1&section=header" width="100%"/>
 
-### &#127942; GitHub Trophy Shelf
+<h3>&#127942; GitHub Trophy Shelf</h3>
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://trophy.ryglcloud.net/?username=Krylo-60&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" width="100%"/>
-</a>
+<br/><p align="center"><a href="https://github.com/ryo-ma/github-profile-trophy">
+<img src="https://trophy.ryglcloud.net/?username=Krylo-60&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=15&margin-h=15&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub Trophies"/>
+</a></p><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a1929,100:050a14&height=1&section=header" width="100%"/>
 
@@ -116,18 +116,18 @@
 <br/>
 
 <!-- Custom System Status Board -->
-<img src="https://github-profile-readme-vert.vercel.app/status-board.svg?v=1.0" alt="System Status Board" width="370" />
+<img src="https://github-profile-readme-vert.vercel.app/status-board.svg?v=1.0" alt="System Status Board" width="100%" />
 
 <br/><br/>
 
 <!-- Custom Tech Stack Grid -->
-<img src="https://github-profile-readme-vert.vercel.app/tech-stack.svg?v=1.0" alt="Weapons of Choice" width="370" />
+<img src="https://github-profile-readme-vert.vercel.app/tech-stack.svg?v=1.0" alt="Weapons of Choice" width="100%" />
 
 <br/><br/>
 
 <!-- GitHub Streak Stats -->
 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-<img src="https://streak-stats.demolab.com/?user=Krylo-60&theme=tokyonight&background=050a14&ring=00f2ff&fire=7000ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=7bdcff&sideLabels=7bdcff&dates=7bdcff&hide_border=true" alt="GitHub Streak Stats" width="370" />
+<img src="https://streak-stats.demolab.com/?user=Krylo-60&theme=tokyonight&background=050a14&ring=00f2ff&fire=7000ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=7bdcff&sideLabels=7bdcff&dates=7bdcff&hide_border=true" alt="GitHub Streak Stats" width="100%" />
 </a>
 
 </td>
@@ -163,13 +163,13 @@
 
 <h3>&#128200; GitHub Telemetry</h3>
 <a href="https://github.com/anuraghazra/github-readme-stats">
-<img src="https://github-stats-extended.vercel.app/api?username=Krylo-60&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&rank_icon=github" alt="GitHub Stats" width="370"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Krylo-60&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&rank_icon=github" alt="GitHub Stats" width="100%"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Krylo-60&layout=compact&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&langs_count=8" alt="Top Languages" width="370"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Krylo-60&layout=compact&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&langs_count=8" alt="Top Languages" width="100%"/>
 </a>
 
 </td>
@@ -187,17 +187,17 @@
 ### &#128204; Pinned Repositories
 
 <a href="https://github.com/Krylo-60/krims-discord-bot">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-discord-bot&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Discord Bot Repo" width="400"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-discord-bot&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Discord Bot Repo" width="48%"/>
 </a>
 <a href="https://github.com/Krylo-60/KryloClient">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=KryloClient&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="KryloClient Repo" width="400"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=KryloClient&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="KryloClient Repo" width="48%"/>
 </a>
 <br/>
 <a href="https://github.com/Krylo-60/krims-bot-dashboard">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-bot-dashboard&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Bot Dashboard Repo" width="400"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-bot-dashboard&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Bot Dashboard Repo" width="48%"/>
 </a>
 <a href="https://github.com/Krylo-60/krims-code-cli">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-code-cli&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Code CLI Repo" width="400"/>
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=Krylo-60&repo=krims-code-cli&theme=tokyonight&hide_border=true&bg_color=050a14&title_color=00f2ff&text_color=edf7ff&icon_color=7bdcff&v=1.2" alt="Krims Code CLI Repo" width="48%"/>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a1929,100:050a14&height=1&section=header" width="100%"/>
