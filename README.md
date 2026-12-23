@@ -34,8 +34,11 @@
 <a href="https://www.krims-code.net/videos">
   <img src="https://img.shields.io/badge/%E2%96%B6%20Trailers-Part%201--3-ff0055?style=for-the-badge&logo=youtube&logoColor=ffffff&labelColor=050a14" alt="Trailers"/>
 </a>
-<a href="https://discord.gg/sYaVJtXgQb">
-  <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Discord%20HQ-sYaVJtXgQb-5865f2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Support Discord"/>
+<a href="https://discord.gg/z2cZNRUhTG">
+  <img src="https://img.shields.io/badge/Krylo%27s%20Skybase-z2cZNRUhTG-5865f2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Krylo's Skybase Discord"/>
+</a>
+<a href="https://discord.gg/S6eZp5nKs5">
+  <img src="https://img.shields.io/badge/Krims%20Code%20Support%20%26%20Update%20Hub-S6eZp5nKs5-5865f2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=050a14" alt="Krims Code Support and Update Hub Discord"/>
 </a>
 </p>
 
