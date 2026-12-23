@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 210" width="410" height="210">
   <style>
     .bg {
       fill: #050a14;
@@ -80,33 +80,33 @@
   
   <!-- Header -->
   <text class="header" x="20" y="32">⚡ TELEMETRY MONITOR</text>
-  <line x1="20" y1="42" x2="340" y2="42" stroke="rgba(0, 242, 255, 0.25)" stroke-width="1"/>
+  <line x1="20" y1="42" x2="390" y2="42" stroke="rgba(0, 242, 255, 0.25)" stroke-width="1"/>
   
   <!-- Stats Items -->
   <!-- Aether Core status -->
   <text class="label" x="25" y="68">AETHER CORE:</text>
-  <text class="val" x="140" y="68">ONLINE</text>
-  <circle class="online-glow" cx="205" cy="64" r="5"/>
+  <text class="val" x="170" y="68">ONLINE</text>
+  <circle class="online-glow" cx="235" cy="64" r="5"/>
   
   <!-- AI Sync Level -->
   <text class="label" x="25" y="93">AI AGENT SYNC:</text>
-  <text class="val" x="140" y="93">100% (CONNECTED)</text>
+  <text class="val" x="170" y="93">100% (CONNECTED)</text>
   
   <!-- Dev Mode -->
   <text class="label" x="25" y="118">VIBE STATUS:</text>
-  <text class="val" x="140" y="118">HYPER-DRIVE</text>
+  <text class="val" x="170" y="118">HYPER-DRIVE</text>
   
   <!-- Project Count -->
   <text class="label" x="25" y="143">SYSTEM DIRECTIVE:</text>
-  <text class="val" x="140" y="143">BUILD &amp; INNOVATE</text>
+  <text class="val" x="170" y="143">BUILD &amp; INNOVATE</text>
   
   <!-- Load Progress Bar -->
   <text class="label" x="25" y="172">LOAD INTEGRITY:</text>
-  <rect x="140" y="162" width="190" height="12" fill="#07162b" rx="3" stroke="rgba(0, 242, 255, 0.1)"/>
-  <rect x="140" y="162" width="190" height="12" fill="url(#bar-grad)" rx="3" filter="url(#glow)">
+  <rect x="170" y="162" width="190" height="12" fill="#07162b" rx="3" stroke="rgba(0, 242, 255, 0.1)"/>
+  <rect x="170" y="162" width="190" height="12" fill="url(#bar-grad)" rx="3" filter="url(#glow)">
     <animate attributeName="width" values="0; 120; 190; 190" keyTimes="0; 0.3; 0.8; 1" dur="4s" repeatCount="indefinite"/>
   </rect>
   
   <!-- Scanline Animation -->
-  <line class="scanline" x1="5" y1="5" x2="355" y2="5"/>
+  <line class="scanline" x1="5" y1="5" x2="405" y2="5"/>
 </svg>
