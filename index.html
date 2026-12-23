@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Krishiv PB - Premium Cyberpunk Portfolio Dashboard. Developer, Gamer, and Creator.">
-  <title>Krishiv PB | System Dashboard</title>
+  <meta name="description" content="Krylo - Premium Cyberpunk Portfolio Dashboard. Developer, Gamer, and Creator.">
+  <title>Krylo | System Dashboard</title>
   
   <!-- Modern Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,18 +25,18 @@
     
     <!-- HEADER PANEL -->
     <header class="card header-card">
-      <h1 class="glitch-title">🚀 KRISHIV PB</h1>
-      <h3 class="subtitle">Grade 7 Master Coder | Full-Stack Creator | Gamer</h3>
+      <h1 class="glitch-title">🚀 KRYLO</h1>
+      <h3 class="subtitle">Full-Stack Software Engineer &amp; Systems Architect | Full-Stack Creator | Gamer</h3>
       
       <!-- Live Typing Terminal Widget -->
       <div class="terminal-container">
-        <object type="image/svg+xml" data="typing.svg" class="terminal-svg" aria-label="Krishiv PB Intro Terminal"></object>
+        <object type="image/svg+xml" data="typing.svg" class="terminal-svg" aria-label="Krylo Intro Terminal"></object>
       </div>
 
       <!-- Social Quick Links -->
       <div class="social-badges">
         <a href="https://krishiv-new-portfoilo.vercel.app" class="badge-link">
-          <img src="https://img.shields.io/badge/Live%20Portfolio-Krishiv%20PB-00f2ff?style=for-the-badge&logo=vercel&logoColor=050a14&labelColor=050a14" alt="Portfolio Badge"/>
+          <img src="https://img.shields.io/badge/Live%20Portfolio-Krylo-00f2ff?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=050a14" alt="Portfolio Badge"/>
         </a>
         <a href="https://www.youtube.com/@KryloBlox60" class="badge-link">
           <img src="https://img.shields.io/badge/YouTube-@KryloBlox60-ff0055?style=for-the-badge&logo=youtube&logoColor=ffffff&labelColor=050a14" alt="YouTube Badge"/>
@@ -49,7 +49,7 @@
         </a>
       </div>
       
-      <p class="quote">"Built to inspire. Built to dominate. Built by a Grade 7 Master Coder."</p>
+      <p class="quote">"Built to inspire. Built to dominate. Built by a Full-Stack Software Engineer &amp; Systems Architect."</p>
     </header>
 
     <!-- BENTO GRID SYSTEM -->
@@ -62,10 +62,10 @@
         <article class="card">
           <h2 class="card-title">⚡ System Profile</h2>
           <ul class="profile-list">
-            <li><strong>Age &amp; Status:</strong> 12-year-old student developer creating bold web experiences.</li>
+            <li><strong>Role &amp; Status:</strong> Full-Stack Software Engineer &amp; Systems Architect creating bold web experiences.</li>
             <li><strong>Philosophy:</strong> Try ideas fast, build without bloat, and refine constantly.</li>
             <li><strong>AI Alliance:</strong> Partnering with autonomous AI agents (Gemini &amp; Antigravity) to hyper-accelerate codebases.</li>
-            <li><strong>Current Objective:</strong> Expanding the <strong>Krishiv PB</strong> digital universe.</li>
+            <li><strong>Current Objective:</strong> Expanding the <strong>Krylo</strong> digital universe.</li>
             <li><strong>System Heartbeat:</strong> <!--HEARTBEAT_STATUS-->Online (Last sync: 2026-12-17 15:56:46 UTC)<!--HEARTBEAT_STATUS_END--></li>
           </ul>
         </article>
@@ -205,7 +205,7 @@
       <article class="card full-width center-content">
         <h2 class="card-title select-left">📈 Git Activity Telemetry (31-Day Window)</h2>
         <a href="https://github.com/ashutosh00710/github-readme-activity-graph" class="stats-card-link">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=00f2ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" class="full-width-img"/>
+          <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=00f2ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" class="full-width-img"/>
         </a>
       </article>
 
@@ -213,18 +213,14 @@
       <article class="card full-width center-content">
         <h2 class="card-title select-left">👾 Contribution Matrix Snake Game</h2>
         <div class="snake-container">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake.svg" />
-            <img alt="github-snake" src="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake.svg" class="full-width-img max-w-750" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake-dark.svg" alt="github-snake" width="100%" />
         </div>
       </article>
 
       <!-- Views Counter & System Active -->
       <div class="footer-meta">
         <img src="https://komarev.com/ghpvc/?username=Krylo-60&color=00f2ff&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" class="views-badge"/>
-        <p class="meta-sub">System active since 2024 · Designed with ⚡ by Krishiv PB &amp; AI Agents</p>
+        <p class="meta-sub">System active since 2024 · Designed with ⚡ by Krylo &amp; AI Agents</p>
       </div>
 
     </footer>
@@ -243,12 +239,13 @@
 
     playPauseBtn.addEventListener('click', () => {
       if (audio.paused) {
-        audio.play().catch(err => {
+        audio.play().then(() => {
+          playIcon.style.display = 'none';
+          pauseIcon.style.display = 'block';
+          equalizer.classList.add('playing');
+        }).catch(err => {
           console.error("Audio playback failed:", err);
         });
-        playIcon.style.display = 'none';
-        pauseIcon.style.display = 'block';
-        equalizer.classList.add('playing');
       } else {
         audio.pause();
         playIcon.style.display = 'block';
