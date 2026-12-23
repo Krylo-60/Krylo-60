@@ -231,7 +231,7 @@
 <img src="https://img.shields.io/badge/%E2%9A%A1%20Contributions-6%2C902%2B-00f2ff?style=for-the-badge&labelColor=050a14" alt="6902+ Contributions"/>
 <img src="https://img.shields.io/badge/%F0%9F%94%A5%20Streak-183%20Days-ff0055?style=for-the-badge&labelColor=050a14" alt="183 Day Streak"/>
 <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20Software%20Engineer-Elite%20Tier-7000ff?style=for-the-badge&labelColor=050a14" alt="Software Engineer"/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%90%20Krishiv%20Studios-Founder-00f2ff?style=for-the-badge&labelColor=050a14" alt="Krishiv Studios"/>
+<img src="https://img.shields.io/badge/%F0%9F%8C%90%20Krims%20Code-Founder-00f2ff?style=for-the-badge&labelColor=050a14" alt="Krims Code"/>
 <img src="https://img.shields.io/badge/%F0%9F%91%91%20Krylo's%20Skybase-Creator-ff0055?style=for-the-badge&labelColor=050a14" alt="Krylo's Skybase"/>
 <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Master%20Coder-Prodigy-00f2ff?style=for-the-badge&labelColor=050a14" alt="Master Coder"/>
 <img src="https://img.shields.io/badge/%E2%9A%A1%20AI%20Builder-Gemini%20%26%20Antigravity-7000ff?style=for-the-badge&labelColor=050a14" alt="AI Builder"/>

@@ -2,7 +2,7 @@ name: Update Profile Grade and Age
 
 on:
 #   schedule:
-#     # Runs at 00:00 UTC every single day to catch your birthday exactly on July 24th
+#     # Disabled scheduled DOB/grade auto-updates for privacy
 #     - cron: '0 0 * * *'
   workflow_dispatch: # Allows manual trigger
 
