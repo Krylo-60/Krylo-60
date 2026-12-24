@@ -36,7 +36,7 @@
       <!-- Social Quick Links -->
       <div class="social-badges">
         <a href="https://www.krims-code.net/projects" class="badge-link">
-          <img src="https://img.shields.io/badge/Live%20Projects-Krims%20Code-00f2ff?style=for-the-badge&logo=vercel&logoColor=050a14&labelColor=050a14" alt="Projects Badge"/>
+          <img src="https://img.shields.io/badge/Live%20Projects-Krims%20Code-00f2ff?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=050a14" alt="Projects Badge"/>
         </a>
         <a href="https://www.youtube.com/@KryloMCYT" class="badge-link">
           <img src="https://img.shields.io/badge/YouTube-@KryloMCYT-ff0055?style=for-the-badge&logo=youtube&logoColor=ffffff&labelColor=050a14" alt="YouTube Badge"/>
@@ -205,7 +205,7 @@
       <article class="card full-width center-content">
         <h2 class="card-title select-left">📈 Git Activity Telemetry (31-Day Window)</h2>
         <a href="https://github.com/ashutosh00710/github-readme-activity-graph" class="stats-card-link">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=00f2ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" class="full-width-img"/>
+          <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Krylo-60&bg_color=050a14&color=00f2ff&line=00f2ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" class="full-width-img"/>
         </a>
       </article>
 
@@ -213,11 +213,7 @@
       <article class="card full-width center-content">
         <h2 class="card-title select-left">👾 Contribution Matrix Snake Game</h2>
         <div class="snake-container">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake.svg" />
-            <img alt="github-snake" src="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake.svg" class="full-width-img max-w-750" />
-          </picture>
+          <img src="https://raw.githubusercontent.com/Krylo-60/Krylo-60/output/github-contribution-grid-snake-dark.svg" alt="github-snake" width="100%" class="full-width-img max-w-750" />
         </div>
       </article>
 
@@ -243,12 +239,13 @@
 
     playPauseBtn.addEventListener('click', () => {
       if (audio.paused) {
-        audio.play().catch(err => {
+        audio.play().then(() => {
+          playIcon.style.display = 'none';
+          pauseIcon.style.display = 'block';
+          equalizer.classList.add('playing');
+        }).catch(err => {
           console.error("Audio playback failed:", err);
         });
-        playIcon.style.display = 'none';
-        pauseIcon.style.display = 'block';
-        equalizer.classList.add('playing');
       } else {
         audio.pause();
         playIcon.style.display = 'block';

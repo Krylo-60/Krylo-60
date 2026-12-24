@@ -1,8 +1,8 @@
-name: Update Profile Grade and Age
+name: Profile Maintenance (Paused)
 
 on:
 #   schedule:
-#     # Disabled scheduled DOB/grade auto-updates for privacy
+#     # Schedule paused
 #     - cron: '0 0 * * *'
   workflow_dispatch: # Allows manual trigger
 
@@ -31,7 +31,7 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md index.html
           if ! git diff-index --quiet HEAD --; then
-            git commit -m "chore: auto-update age and academic grade for $(date +%Y-%m-%d)"
+            git commit -m "chore: profile maintenance"
             git push origin main
           else
             echo "No changes to commit"
